@@ -1,24 +1,62 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Umar Rafiq. 6th Semester Computer Science student at FAST-NUCES Lahore, interested in AI Engineering and LLM-based applications." />
+# Hi, I'm Umar Rafiq 👋
 
-<br/><br/>
+**CS Student @ FAST-NUCES Lahore · Aspiring Software & AI Engineer**
 
-<img src="./about.svg" width="100%" alt="About me: I'm a Computer Science student with a growing interest in AI Engineering and LLM-based applications. I'm focused on strengthening my core CS fundamentals while learning to build practical software with modern AI tools, APIs, and web technologies." />
+Building practical software at the intersection of core Computer Science, full-stack web development, and LLM-based applications.
 
-<br/><br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umar-rafiq-462b1a331/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umarp2927@gmail.com)
 
-<img src="./skills.svg" width="100%" alt="AI and LLMs: Generative AI fundamentals, Prompt Engineering, LLM APIs, structured outputs. Development: JavaScript, React.js, Node.js, Express.js, REST APIs. CS Fundamentals: Data Structures and Algorithms, Object-Oriented Programming, Database Systems. Tools: Git, GitHub, Postman." />
+</div>
 
-<br/><br/>
+---
 
-<img src="./footer.svg" width="100%" alt="I'm looking to learn from experienced engineers, collaborate on meaningful projects, and prepare for entry-level Software Engineering or AI Engineering roles. Feel free to connect!" />
+### About Me
 
-<br/><br/>
+- 🎓 **6th Semester BS Computer Science** student at **FAST-NUCES (Lahore)**
+- 🤖 Exploring **AI Engineering** — specifically LLM APIs, prompt engineering, and structured outputs
+- 💻 Strengthening my **CS fundamentals** while building full-stack web applications
+- 🤝 Open to collaborating on meaningful projects, learning from experienced engineers, and preparing for **Software Engineering** or **AI Engineering** roles
 
-<!-- Replace YOUR-LINKEDIN-ID and YOUR-EMAIL below with your own details -->
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-4F6650?style=for-the-badge" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-7F9578?style=for-the-badge" alt="Email" /></a>
+---
 
+### Tech Stack & Focus Areas
+
+#### AI & LLMs
+![Generative AI](https://img.shields.io/badge/Generative_AI-111111?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-111111?style=flat-square&logo=probot&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs_&_Structured_Outputs-111111?style=flat-square&logo=json&logoColor=white)
+
+#### Web Development
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
+
+#### CS Fundamentals & Tools
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-4B5563?style=flat-square)
+![OOP](https://img.shields.io/badge/Object--Oriented_Programming-4B5563?style=flat-square)
+![Databases](https://img.shields.io/badge/Database_Systems-4B5563?style=flat-square&logo=databricks&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+### GitHub Activity
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=umarp2927-afk&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarp2927-afk&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Always learning, always building. Feel free to reach out if you'd like to collaborate or chat!</sub>
 </div>
